@@ -416,13 +416,11 @@ int main(int argc, char **argv)
 }
 
 ```
-
 ## OUTPUT:
 WITH MEMSET
 <img width="1207" height="727" alt="image" src="https://github.com/user-attachments/assets/313fb57e-3704-4c90-b130-3429548d30a7" />
 
 WITHOUT MEMSET
 <img width="1205" height="826" alt="image" src="https://github.com/user-attachments/assets/90cc7ddc-d742-4cc9-8857-94c3dec9f865" />
-
 ## RESULT:
 Thus the program has been executed by using unified memory. It is observed that removing memset function has given less time.
